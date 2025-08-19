@@ -1,0 +1,37 @@
+body {
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ff0000;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-style: dotted;
+    border: blue;
+    border-width: 250px;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+    font-style: italic;
+    background-color: hsl(233, 54%, 67%);
+    border-top-style: dotted;
+    border-left-style:dashed;
+    border-bottom-style: solid;
+    border-right-style: none;
+    padding: 20px;
+    width: 500px;
+}
+
+span {
+    font-weight: bold;
+    color: #01ffff;
+    margin-right: 5px;
+    margin-left: 2px;
+}
